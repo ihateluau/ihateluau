@@ -30,4 +30,4 @@
 | ⚙️ **C++** | Performance-focused projects |
 | 🌙 **Lua / Luau** | Game scripting & Roblox development |
 
-i used ai to make this btw. sorry.
+i used ai to make this homepage btw. 
